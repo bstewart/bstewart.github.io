@@ -7,6 +7,10 @@ current:
     role: Ph.D. student, Sociology
     relation: Chair, Dissertation Committee
     website: https://sociology.princeton.edu/people/julia-byeon
+  - name: Edward Chen
+    role: Ph.D. student, ORFE
+    relation: Chair, Dissertation Committee
+    website: https://www.linkedin.com/in/edward-chen-167849176
   - name: Zachary Bamberger
     role: Data and Decision Sciences, Technion
     relation: Member, Dissertation Committee
@@ -23,6 +27,14 @@ current:
     role: Ph.D. student, Sociology
     relation: Member, Dissertation Committee
     website: https://www.linkedin.com/in/emily-cantrell
+  - name: Jihoon Chung
+    role: Ph.D. student, Computer Science
+    relation: Member, Dissertation Committee
+    website: https://www.cs.princeton.edu/~jc5933/blog/
+  - name: Tiffany Liu
+    role: Ph.D. student, Sociology
+    relation: Member, Dissertation Committee
+    website: https://sociology.princeton.edu/people/tiffany-liu
   - name: Alessandra Rister Portinari Maranca
     role: Ph.D. student, Sociology
     relation: ""
