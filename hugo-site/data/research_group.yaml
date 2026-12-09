@@ -3,6 +3,10 @@ current:
     role: Senior Research Specialist
     relation: ""
     website: "https://scholar.google.com/citations?user=y4Za5gcAAAAJ&hl=en&oi=ao"
+  - name: Nanum Jeon
+    role: Postdoctoral Research Associate, Office of Population Research
+    relation: ""
+    website: https://www.nanumjeon.org/
   - name: Julia Byeon
     role: Ph.D. student, Sociology
     relation: Chair, Dissertation Committee
@@ -41,7 +45,7 @@ current:
     website: https://alessandraristerportinarimaranca.com/
   - name: Sofia Avila
     role: Ph.D. student, Sociology
-    relation: ""
+    relation: Member, Dissertation Committee
     website: https://sociology.princeton.edu/people/sofia-avila
   - name: Javier Fernandez
     role: Ph.D. student, Sociology

@@ -1,5 +1,5 @@
 {{- $page := . -}}
-{{- $pub := $page.Params.publication | default "" -}}
+{{- $pub := $page.Params.publication_short | default ($page.Params.publication | default "") -}}
 {{- $types := $page.Params.publication_types | default slice -}}
 {{- if $pub -}}
   {{- $lowerPub := lower $pub -}}
